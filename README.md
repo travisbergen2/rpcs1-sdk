@@ -240,6 +240,8 @@ Discovery metadata:
 - LLM overview: [https://rpcs1.dev/llms.txt](https://rpcs1.dev/llms.txt)
 - MCP Registry manifest: [`server.json`](./server.json)
 
+  [![RPCS-1 Agent Tuner & Translation Bridge MCP server](https://mcprush.com/badge/rpcs-1-agent-tuner-translation-bridge-mcp/card.svg)](https://mcprush.com/to/rpcs-1-agent-tuner-translation-bridge-mcp?ref=badge)
+
 Production controls:
 
 - `MCP_HOURLY_LIMIT` controls per-instance MCP throttling (default: `120` requests per IP/hour).

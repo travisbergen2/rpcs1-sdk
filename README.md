@@ -241,6 +241,7 @@ Discovery metadata:
 - MCP Registry manifest: [`server.json`](./server.json)
 
   [![RPCS-1 Agent Tuner & Translation Bridge MCP server](https://mcprush.com/badge/rpcs-1-agent-tuner-translation-bridge-mcp/card.svg)](https://mcprush.com/to/rpcs-1-agent-tuner-translation-bridge-mcp?ref=badge)
+  [![SealKeeper SEAL](https://api.sealkeeper.run/v1/agents/5aAz8ac7uwzdJOvY7T_u75a1reAdd96li9T7Pbz9_vg/badge.svg)](https://sealkeeper.run/agents/rpcs1.dev/rpcs1-dev)
 
 Production controls:
 

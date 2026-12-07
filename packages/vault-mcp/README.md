@@ -9,6 +9,8 @@ It runs entirely on your machine. Nothing is hosted. Obsidian doesn't even
 need to be open — the server reads the vault folder directly, so it also works
 on any plain folder of markdown notes.
 
+[![Explicit Formula — Second Brain MCP server](https://mcprush.com/badge/explicit-formula-second-brain-mcp/card.svg)](https://mcprush.com/to/explicit-formula-second-brain-mcp?ref=badge)
+
 ## ⚠️ What leaves your machine (read this)
 
 Note content goes to exactly one place: **the AI app you connected this server
